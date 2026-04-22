@@ -1,0 +1,14 @@
+# Contact Management System Requirements
+# Week 3 Project - Functions & Dictionaries
+
+# This project uses only Python standard library modules
+# No external dependencies required
+
+# Standard library modules used:
+# - json (for data persistence)
+# - re (for validation patterns)
+# - datetime (for timestamps)
+# - csv (for export functionality)
+# - os (for file operations)
+
+# Python version: 3.6 or higher recommended
